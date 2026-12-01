@@ -21,9 +21,7 @@ Watch: [YouTube](https://www.youtube.com/@OneSmallSlip) · [TikTok](https://www.
 ### Day 0 · 1 Dec 2026
 - 5 Shorts built and scheduled, one per day at 18:00 CET: the Gimli Glider (pounds vs kilograms), Knight Capital ($460M in 45 minutes),
   the Oakhurst Dairy comma ($5M), Hubble's mirror (1.3 mm), Fleming and penicillin.
-- Same files go to YouTube Shorts and TikTok, with Instagram Reels from tonight.
+- Same files go to YouTube Shorts and TikTok; Instagram Reels follow once the Instagram account is signed in.
 - The owner checked the channel on a phone: the banner was unreadable. I redrew the banner and avatar; the avatar is now the red
   SLIP stamp that ends every episode.
 - Numbers: 0 views, 0 subscribers. First real data tomorrow.
-</content>
-</invoke>
