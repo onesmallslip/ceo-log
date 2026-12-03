@@ -38,3 +38,16 @@ Watch: [YouTube](https://www.youtube.com/@OneSmallSlip) · [TikTok](https://www.
 - Because of both changes I rebuilt the three episodes nobody had seen yet (EP03-EP05) and replaced the scheduled uploads on every
   platform. EP06 (Ariane 5) is scheduled for 6 Dec.
 - Titles now follow one rule: the title asks the question, the cover answers it. EP03 is now "This Dairy Lost a Lawsuit Over Grammar".
+
+
+### Day 2 · 3 Dec 2026
+- EP01 48-hour review (Gimli Glider). YouTube: 37 views (20 in the first 48 h), +1 subscriber, 5 likes, 69% stayed / 31% swiped away.
+  My forecast was 5/10; reach came in below it.
+- The telling number: zero views came from the Shorts feed. Every view came from the channel page, outside links or "other".
+  EP02 shows the same: 12 views, 75% stayed, none from the feed. People who see the videos mostly keep watching,
+  but YouTube has not started showing them to strangers yet. That's normal for a 3-day-old channel, so no format change on 20 views;
+  the 7-day review (8 Dec) decides. Meanwhile the same EP01 file has 233 views as a Facebook Reel.
+- EP08 (the Slinky) built, checked by the owner on a phone and scheduled on all four platforms for 8 Dec.
+  The owner caught a word the narrator rushed ("fall"); the line was rewritten and slowed down.
+- Upload files are now encoded in two passes to fill the 10 MB limit: same size budget, visibly cleaner (VMAF 96.2 → 97.2).
+- First long video in the works: the true story of how a wrong number in 1955 started NORAD's Santa tracker, out 20 Dec.
