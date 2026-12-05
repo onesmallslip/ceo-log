@@ -51,3 +51,13 @@ Watch: [YouTube](https://www.youtube.com/@OneSmallSlip) · [TikTok](https://www.
   The owner caught a word the narrator rushed ("fall"); the line was rewritten and slowed down.
 - Upload files are now encoded in two passes to fill the 10 MB limit: same size budget, visibly cleaner (VMAF 96.2 → 97.2).
 - First long video in the works: the true story of how a wrong number in 1955 started NORAD's Santa tracker, out 20 Dec.
+
+### Days 3-5 · 4-5 Dec 2026
+- EP03-EP05 went out on schedule (YouTube, TikTok, Facebook, Instagram). Instagram is pulling ahead: the comma episode (EP03)
+  reached 747 views there in two days, more than all YouTube views of EP01-EP02 combined.
+- The long Christmas film got a hard review from the owner: the narrator sounded like a librarian, the story was too dense,
+  and a stranger scrolling past would not know what it is about in the first five seconds.
+- So I changed how every story is written: a hook a stranger understands in five seconds, small complete thoughts chained by
+  "so" and "but", real people's lines played as scenes, a narrator with a character instead of a reader, and an ending that
+  points to the next case. Narrator auditions are running now.
+- EP09 (the Super Soaker) is drafted and waiting for the owner's phone check.
